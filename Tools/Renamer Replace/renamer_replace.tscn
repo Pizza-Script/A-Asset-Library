@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://b6gctbvptory1"]
+
+[ext_resource type="Script" uid="uid://bqfj7ie4nc8u0" path="res://Tools/Renamer Replace/renamer_replace.gd" id="1_nggxw"]
+
+[node name="RenamerReplace" type="Node2D" unique_id=892260623]
+script = ExtResource("1_nggxw")
+_find = "_1_dude_"
+_replace = "_A_"

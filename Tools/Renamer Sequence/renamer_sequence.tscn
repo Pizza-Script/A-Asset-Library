@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cr6ua8oqtsfc"]
+
+[ext_resource type="Script" uid="uid://cuba4bu7cr28y" path="res://Tools/Renamer Sequence/renamer_sequence.gd" id="1_t81sw"]
+
+[node name="RenamerSequence" type="Node2D" unique_id=892260623]
+script = ExtResource("1_t81sw")
+_base = "hero_buffs"

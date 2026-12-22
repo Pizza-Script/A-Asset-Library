@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://3o8ut7m4t5sb"]
+
+[ext_resource type="Script" uid="uid://1at5vixly342" path="res://Tools/SlicerY/slicer_y.gd" id="1_gvsbo"]
+
+[node name="SlicerY" type="Node2D" unique_id=796756128]
+script = ExtResource("1_gvsbo")
+_y_size = 24

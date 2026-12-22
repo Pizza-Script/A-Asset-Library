@@ -1,0 +1,54 @@
+{
+	"version": "2.2.0",
+	"release": "https://github.com/mssbabou/Godot-Git/releases/download/v2.2.0/",
+	"releases": "https://github.com/mssbabou/Godot-Git/releases/download/{tag}/",
+	"latest": "https://api.github.com/repos/mssbabou/Godot-Git/releases/latest",
+	"addon": {
+		"LICENSE": "2b810af6498422b0a9815efb9e200489b7b1b41a15e5dc4757957e5369c6c685",
+		"README.md": "49e61ea032cc39def5f8059fb82aa74f48fc1171791014771e0640bef7441594",
+		"loader.gd": "e83616988993dd0979316a00e13295f2984f4ce49daf14d7cb9bf083fe980c55",
+		"loader.gd.uid": "8cc6215b55e7c4028636abffb434dee1e04431a3b594d5eeb409467506bbe1f9",
+		"plugin.cfg": "a6e6c30cd25e7977d4d5f32c9a73ba9e9a3fb2cc945689c0ab6b065d423c49ee",
+		"plugin.gd": "5aebb00cc0949c66b561e7c34f8573da9b88ea6f06c5f61a3be3c88f4ea55a12",
+		"plugin.gd.uid": "8ef4f95310ffffc780d4a37f3b4d5932fc7f37011654299c23e9adb9c6c980e8",
+		"thirdparty/godot-cpp-LICENSE.md": "26a5b210d90760156ce886267ce9df235787dcc6cebfd7ecd95ef5b6fdcc95bf",
+		"thirdparty/libgit2-COPYING.txt": "e0938121c0554985fe17196ac38fc590d149268e9c46e0c0e7a2eae1354fae71"
+	},
+	"platforms": {
+		"windows.x86_64": {
+			"zip": "godot_git-v2.2.0-windows-x86_64.zip",
+			"files": {
+				"godot_git.gdextension": "59933f92cba5dfe31b15975c6052d7c7f8bcb6cb5a9d515678bd1fb74696cefd",
+				"bin/windows/libgodot_git.windows.editor.x86_64.dll": "1f9d1dc6e81e6e4796e0f4398513b3b704137914db5bd390208c48d8aec2a480"
+			}
+		},
+		"windows.arm64": {
+			"zip": "godot_git-v2.2.0-windows-arm64.zip",
+			"files": {
+				"godot_git.gdextension": "59933f92cba5dfe31b15975c6052d7c7f8bcb6cb5a9d515678bd1fb74696cefd",
+				"bin/windows/libgodot_git.windows.editor.arm64.dll": "c757b59d73a546a901243d191ea2864f12b659100f6211b4daba47346084ad17"
+			}
+		},
+		"linux.x86_64": {
+			"zip": "godot_git-v2.2.0-linux-x86_64.zip",
+			"files": {
+				"godot_git.gdextension": "59933f92cba5dfe31b15975c6052d7c7f8bcb6cb5a9d515678bd1fb74696cefd",
+				"bin/linux/libgodot_git.linux.editor.x86_64.so": "aac9063dba088a52b4b5a7b6525c6e1d6e9a82113cdb4b1bcb07e0ffbd515531"
+			}
+		},
+		"linux.arm64": {
+			"zip": "godot_git-v2.2.0-linux-arm64.zip",
+			"files": {
+				"godot_git.gdextension": "59933f92cba5dfe31b15975c6052d7c7f8bcb6cb5a9d515678bd1fb74696cefd",
+				"bin/linux/libgodot_git.linux.editor.arm64.so": "dafed0d96d408ef8be7b992b91427a4227b0a161812c3bda43f62ecec4f65ae3"
+			}
+		},
+		"macos": {
+			"zip": "godot_git-v2.2.0-macos.zip",
+			"files": {
+				"godot_git.gdextension": "59933f92cba5dfe31b15975c6052d7c7f8bcb6cb5a9d515678bd1fb74696cefd",
+				"bin/macos/libgodot_git.macos.editor.framework/libgodot_git.macos.editor": "d8972fcf4d3de13398c29bde7aff1bb7170145f5a16ad5fe8a492940e7faea28"
+			}
+		}
+	}
+}

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://jwed46ixlydq"]
+
+[ext_resource type="Script" uid="uid://dsh7pvx8sj8xo" path="res://Tools/Z FolderCreator/folder_creator.gd" id="1_ce774"]
+
+[node name="FolderCreator" type="Node2D" unique_id=566648956]
+script = ExtResource("1_ce774")

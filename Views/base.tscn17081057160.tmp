@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bo5x5hwa1s8r6"]
+
+[ext_resource type="Script" uid="uid://b7i184a3p5jqy" path="res://Nodes/base.gd" id="1_fyxmt"]
+[ext_resource type="Shader" uid="uid://dxanifpmjuobe" path="res://00 Core/D Tools/Nodes/my_sprite_2d.gdshader" id="2_2pays"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_doy6r"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_doy6r"]
+shader = ExtResource("2_2pays")
+
+[node name="Base" type="Area2D" unique_id=1220369558]
+script = ExtResource("1_fyxmt")
+metadata/_custom_type_script = "uid://dpvsdd3jf86ls"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1091505053]
+shape = SubResource("RectangleShape2D_doy6r")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1409044192]
+texture_filter = 2
+material = SubResource("ShaderMaterial_doy6r")

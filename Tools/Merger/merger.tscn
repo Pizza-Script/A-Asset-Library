@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://b2n5f2igd2pt3"]
+
+[ext_resource type="Script" uid="uid://c83ds3jhtfhxq" path="res://Tools/Merger/merger.gd" id="1_hdk5g"]
+
+[node name="Merger" type="Node2D" unique_id=566648956]
+script = ExtResource("1_hdk5g")
+_name = "bar_b.png"

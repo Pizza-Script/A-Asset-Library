@@ -1,0 +1,275 @@
+[gd_scene format=3 uid="uid://esckbvgfrtfn"]
+
+[ext_resource type="Script" uid="uid://dxqf0p2qrwqwe" path="res://Views/main.gd" id="1_l6pec"]
+[ext_resource type="Script" uid="uid://cfahqhabtyypq" path="res://00 Core/A Global/global.gd" id="2_vsp3i"]
+[ext_resource type="Script" uid="uid://c7dbwwyneposg" path="res://00 Core/A Global/my_core.gd" id="3_svoh3"]
+[ext_resource type="Script" uid="uid://hsmave4dhjxo" path="res://00 Core/A Global/my_draw.gd" id="4_vh2oj"]
+[ext_resource type="Script" uid="uid://dlbcsxejb314d" path="res://00 Core/A Global/my_grid.gd" id="5_fqgs2"]
+[ext_resource type="Script" uid="uid://dqdk0pvrx7rjv" path="res://00 Core/A Global/my_node.gd" id="6_ftd6e"]
+[ext_resource type="Script" uid="uid://ch661gnn7q5oo" path="res://00 Core/A Global/my_rand.gd" id="7_x5ldn"]
+[ext_resource type="Script" uid="uid://b3or3a67hfn6v" path="res://00 Core/A Global/my_save.gd" id="8_owits"]
+[ext_resource type="Script" uid="uid://cwtw8vemtuw7x" path="res://00 Core/A Global/my_util.gd" id="9_a7hfv"]
+[ext_resource type="Script" uid="uid://cji0xystyr0io" path="res://00 Core/C Custom/my_camera.gd" id="10_jorfc"]
+[ext_resource type="Script" uid="uid://bgovwayu7fxko" path="res://00 Core/B Control/my_interface.gd" id="11_pkrla"]
+[ext_resource type="Script" uid="uid://lo7n8k247e0f" path="res://00 Core/B Control/A MenuToggle/menu_toggle.gd" id="12_281r7"]
+[ext_resource type="Texture2D" uid="uid://dktx7sv7p02n3" path="res://00 Core/B Control/MyGuide/KeyOthers/button_escape.png" id="13_gfudp"]
+[ext_resource type="LabelSettings" uid="uid://cs5ienm1a5ul2" path="res://00 Core/B Control/MyGuide/my_guide.tres" id="14_735w6"]
+[ext_resource type="Texture2D" uid="uid://p1f28w5yp0xg" path="res://00 Core/B Control/MyGuide/Mouse/mouse_middle.png" id="15_dx5oq"]
+[ext_resource type="Texture2D" uid="uid://b8qeeppaecnu4" path="res://00 Core/B Control/MyGuide/KeyOthers/button_wasd.png" id="16_7hfgu"]
+[ext_resource type="Texture2D" uid="uid://cka0jccpygkxd" path="res://00 Core/B Control/MyGuide/KeyLetters/button_key_b.png" id="17_2xtjl"]
+[ext_resource type="Texture2D" uid="uid://cuymy05lo5hfp" path="res://00 Core/B Control/MyGuide/Mouse/mouse_left.png" id="18_dr3eh"]
+[ext_resource type="Texture2D" uid="uid://di5j86hxju6o6" path="res://00 Core/B Control/A MenuToggle/menu.png" id="19_ch7qv"]
+[ext_resource type="Texture2D" uid="uid://b26igkbw38evl" path="res://00 Core/B Control/MyGuide/KeyLetters/button_key_l.png" id="19_svoh3"]
+[ext_resource type="Script" uid="uid://j4mokvq7k3q3" path="res://00 Core/B Control/MyButton/my_button.gd" id="20_srdnd"]
+[ext_resource type="Texture2D" uid="uid://bu7ne4qwbim3v" path="res://Views/bg_black.png" id="21_hntna"]
+[ext_resource type="Script" uid="uid://bm8oynjdcatfl" path="res://Views/bg.gd" id="22_be1wv"]
+[ext_resource type="Script" uid="uid://d5fkx1hprm0i" path="res://Views/label.gd" id="22_ftd6e"]
+[ext_resource type="Script" uid="uid://coh2xva7ai7bq" path="res://00 Core/B Control/MyInput/my_input.gd" id="22_vh2oj"]
+[ext_resource type="FontFile" uid="uid://deea0daot1elp" path="res://00 Core/F Assets/Fonts/M6x11.ttf" id="23_ftd6e"]
+[ext_resource type="Texture2D" uid="uid://cgcanvpnp6xbl" path="res://Views/bg_white.png" id="23_vsp3i"]
+
+[node name="Main" type="Node2D" unique_id=1053679075 node_paths=PackedStringArray("_label")]
+script = ExtResource("1_l6pec")
+_label = NodePath("MyInterface/BaseControl/Label")
+
+[node name="Global" type="Node" parent="." unique_id=1144424444]
+script = ExtResource("2_vsp3i")
+metadata/_custom_type_script = "uid://cfahqhabtyypq"
+
+[node name="MyCore" type="Node" parent="Global" unique_id=486590831]
+script = ExtResource("3_svoh3")
+
+[node name="MyDraw" type="Node" parent="Global" unique_id=1735831602]
+script = ExtResource("4_vh2oj")
+
+[node name="MyGrid" type="Node" parent="Global" unique_id=323802205]
+script = ExtResource("5_fqgs2")
+
+[node name="MyNode" type="Node" parent="Global" unique_id=437800439]
+script = ExtResource("6_ftd6e")
+
+[node name="MyRand" type="Node" parent="Global" unique_id=452821926]
+script = ExtResource("7_x5ldn")
+
+[node name="MySave" type="Node" parent="Global" unique_id=1973256458]
+script = ExtResource("8_owits")
+
+[node name="MyUtil" type="Node" parent="Global" unique_id=1605373789]
+script = ExtResource("9_a7hfv")
+
+[node name="MyCamera" type="Camera2D" parent="." unique_id=509473191]
+script = ExtResource("10_jorfc")
+_zoom_to_mouse = true
+_zoom_smooth = true
+_speed = 500
+
+[node name="MyInterface" type="CanvasLayer" parent="." unique_id=1765714307]
+scale = Vector2(0.5, 0.5)
+transform = Transform2D(0.5, 0, 0, 0.5, 0, 0)
+script = ExtResource("11_pkrla")
+
+[node name="BaseControl" type="Control" parent="MyInterface" unique_id=478113705]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2, 2)
+mouse_filter = 2
+
+[node name="ReferenceRect" type="ReferenceRect" parent="MyInterface/BaseControl" unique_id=375654654]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = 32.0
+offset_right = -16.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+border_color = Color(0.5372549, 0.6627451, 0.9607843, 0.19607843)
+editor_only = false
+
+[node name="MenuToggle" type="Control" parent="MyInterface/BaseControl" unique_id=1183571667]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -640.0
+offset_bottom = -360.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2, 2)
+mouse_filter = 2
+script = ExtResource("12_281r7")
+
+[node name="Panel" type="Panel" parent="MyInterface/BaseControl/MenuToggle" unique_id=622710587]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -128.0
+offset_bottom = 160.0
+grow_horizontal = 0
+
+[node name="BoxEscape" type="HBoxContainer" parent="MyInterface/BaseControl/MenuToggle/Panel" unique_id=1012178130]
+layout_mode = 0
+offset_left = 9.5
+offset_top = 16.0
+offset_right = 121.5
+offset_bottom = 32.0
+theme_override_constants/separation = 12
+metadata/_edit_group_ = true
+
+[node name="TextureRect" type="TextureRect" parent="MyInterface/BaseControl/MenuToggle/Panel/BoxEscape" unique_id=1410892382]
+layout_mode = 2
+texture = ExtResource("13_gfudp")
+
+[node name="Label" type="Label" parent="MyInterface/BaseControl/MenuToggle/Panel/BoxEscape" unique_id=902202562]
+layout_mode = 2
+text = "OPEN MENU"
+label_settings = ExtResource("14_735w6")
+vertical_alignment = 1
+
+[node name="BoxZoom" type="HBoxContainer" parent="MyInterface/BaseControl/MenuToggle/Panel" unique_id=737435642]
+layout_mode = 0
+offset_left = 9.5
+offset_top = 40.0
+offset_right = 121.5
+offset_bottom = 56.0
+theme_override_constants/separation = 12
+metadata/_edit_group_ = true
+
+[node name="TextureRect" type="TextureRect" parent="MyInterface/BaseControl/MenuToggle/Panel/BoxZoom" unique_id=463678755]
+layout_mode = 2
+texture = ExtResource("15_dx5oq")
+
+[node name="Label" type="Label" parent="MyInterface/BaseControl/MenuToggle/Panel/BoxZoom" unique_id=116370144]
+layout_mode = 2
+text = "CAMERA ZOOM"
+label_settings = ExtResource("14_735w6")
+vertical_alignment = 1
+
+[node name="BoxZoomMove" type="HBoxContainer" parent="MyInterface/BaseControl/MenuToggle/Panel" unique_id=1046235388]
+layout_mode = 0
+offset_left = 1.5
+offset_top = 64.0
+offset_right = 113.5
+offset_bottom = 80.0
+metadata/_edit_group_ = true
+
+[node name="TextureRect" type="TextureRect" parent="MyInterface/BaseControl/MenuToggle/Panel/BoxZoomMove" unique_id=1064725475]
+layout_mode = 2
+texture = ExtResource("16_7hfgu")
+
+[node name="Label" type="Label" parent="MyInterface/BaseControl/MenuToggle/Panel/BoxZoomMove" unique_id=1185694784]
+layout_mode = 2
+text = "CAMERA MOVE"
+label_settings = ExtResource("14_735w6")
+vertical_alignment = 1
+
+[node name="BoxFocus" type="HBoxContainer" parent="MyInterface/BaseControl/MenuToggle/Panel" unique_id=1293751746]
+layout_mode = 0
+offset_left = 9.5
+offset_top = 88.0
+offset_right = 121.5
+offset_bottom = 104.0
+theme_override_constants/separation = 12
+metadata/_edit_group_ = true
+
+[node name="TextureRect" type="TextureRect" parent="MyInterface/BaseControl/MenuToggle/Panel/BoxFocus" unique_id=435920542]
+layout_mode = 2
+texture = ExtResource("18_dr3eh")
+
+[node name="Label" type="Label" parent="MyInterface/BaseControl/MenuToggle/Panel/BoxFocus" unique_id=1974764934]
+layout_mode = 2
+text = "TOGGLE FOCUS"
+label_settings = ExtResource("14_735w6")
+vertical_alignment = 1
+
+[node name="BoxBorder" type="HBoxContainer" parent="MyInterface/BaseControl/MenuToggle/Panel" unique_id=214607608]
+layout_mode = 0
+offset_left = 9.5
+offset_top = 112.0
+offset_right = 121.5
+offset_bottom = 128.0
+theme_override_constants/separation = 12
+metadata/_edit_group_ = true
+
+[node name="TextureRect" type="TextureRect" parent="MyInterface/BaseControl/MenuToggle/Panel/BoxBorder" unique_id=1583111036]
+layout_mode = 2
+texture = ExtResource("17_2xtjl")
+
+[node name="Label" type="Label" parent="MyInterface/BaseControl/MenuToggle/Panel/BoxBorder" unique_id=232414360]
+layout_mode = 2
+text = "TOGGLE BORDER"
+label_settings = ExtResource("14_735w6")
+vertical_alignment = 1
+
+[node name="BoxLight" type="HBoxContainer" parent="MyInterface/BaseControl/MenuToggle/Panel" unique_id=389722085]
+layout_mode = 0
+offset_left = 9.5
+offset_top = 136.0
+offset_right = 121.5
+offset_bottom = 152.0
+theme_override_constants/separation = 12
+metadata/_edit_group_ = true
+
+[node name="TextureRect" type="TextureRect" parent="MyInterface/BaseControl/MenuToggle/Panel/BoxLight" unique_id=2007918077]
+layout_mode = 2
+texture = ExtResource("19_svoh3")
+
+[node name="Label" type="Label" parent="MyInterface/BaseControl/MenuToggle/Panel/BoxLight" unique_id=862024861]
+layout_mode = 2
+text = "TOGGLE LIGHT"
+label_settings = ExtResource("14_735w6")
+vertical_alignment = 1
+
+[node name="BtnMenu" type="TextureButton" parent="MyInterface/BaseControl/MenuToggle" unique_id=235940606]
+process_mode = 3
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -24.0
+offset_top = 16.0
+offset_right = -8.0
+offset_bottom = 32.0
+grow_horizontal = 0
+focus_mode = 0
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("19_ch7qv")
+script = ExtResource("20_srdnd")
+
+[node name="Label" type="Control" parent="MyInterface/BaseControl" unique_id=2125726114]
+anchors_preset = 0
+offset_left = 16.0
+offset_top = 8.0
+offset_right = 384.0
+offset_bottom = 32.0
+script = ExtResource("22_ftd6e")
+
+[node name="MyInput" type="LineEdit" parent="MyInterface/BaseControl/Label" unique_id=263587232]
+layout_mode = 0
+offset_top = -1.0
+offset_right = 368.0
+offset_bottom = 23.0
+theme_override_fonts/font = ExtResource("23_ftd6e")
+text = "0 items selected"
+script = ExtResource("22_vh2oj")
+metadata/_custom_type_script = "uid://coh2xva7ai7bq"
+
+[node name="Background" type="TextureRect" parent="." unique_id=1439017763]
+offset_right = 1280.0
+offset_bottom = 720.0
+mouse_filter = 2
+texture = ExtResource("21_hntna")
+stretch_mode = 1
+script = ExtResource("22_be1wv")
+_bg_white = ExtResource("23_vsp3i")
+_bg_black = ExtResource("21_hntna")
+
+[node name="Parent" type="Node2D" parent="." unique_id=854848245]

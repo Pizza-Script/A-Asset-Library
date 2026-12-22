@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://d20lh8n6hnox0"]
+
+[ext_resource type="Script" uid="uid://dfgop44evbrmp" path="res://Tools/TrimmerX/trimmer_x.gd" id="1_spxkh"]
+
+[node name="TrimmerX" type="Node2D" unique_id=796756128]
+script = ExtResource("1_spxkh")
+_x_size = 24

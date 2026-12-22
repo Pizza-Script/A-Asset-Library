@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://c1o2hgqwg0d0m"]
+
+[ext_resource type="Script" uid="uid://8xgmqvhsfla7" path="res://Tools/Margin Four/margin_four.gd" id="1_jcncu"]
+
+[node name="MarginFour" type="Node2D" unique_id=2087404257]
+script = ExtResource("1_jcncu")
+_cell_size = Vector2i(20, 28)
+_margin_L = 6
+_margin_R = 6
+_margin_T = 2
+_margin_B = 2

@@ -1,0 +1,149 @@
+[gd_scene format=3 uid="uid://bd7dx2kb1aglc"]
+
+[ext_resource type="PackedScene" uid="uid://bwnnq5ept6k5s" path="res://00 Core/B Control/MyButtonBg/my_button_bg.tscn" id="1_sdnps"]
+[ext_resource type="FontFile" uid="uid://duxainnndtyei" path="res://00 Core/F Assets/Fonts/5x5 mono.ttf" id="2_jhpd4"]
+[ext_resource type="PackedScene" uid="uid://cer010g53uc70" path="res://00 Core/B Control/MyCheckBox/my_check_box.tscn" id="3_2v2ga"]
+[ext_resource type="ButtonGroup" uid="uid://ce58i23aybx78" path="res://00 Core/B Control/MyCheckRadio/my_check_radio_group.tres" id="4_lieqk"]
+[ext_resource type="PackedScene" uid="uid://dlpajhgov1bhe" path="res://00 Core/B Control/MyCheckRadio/my_check_radio.tscn" id="5_nymos"]
+[ext_resource type="PackedScene" uid="uid://rmbr1xasx0nc" path="res://00 Core/B Control/MyCounter/my_counter.tscn" id="6_21lds"]
+[ext_resource type="PackedScene" uid="uid://cf815vmb5xaf3" path="res://00 Core/B Control/MyCounterFour/my_counter_four.tscn" id="7_k2cs0"]
+[ext_resource type="PackedScene" uid="uid://fudn7c8b4u3v" path="res://00 Core/B Control/MyInput/my_input.tscn" id="8_c08qd"]
+[ext_resource type="PackedScene" uid="uid://copqtn23jftu" path="res://00 Core/B Control/MyLabelCopy/my_label_copy.tscn" id="9_vb8of"]
+[ext_resource type="PackedScene" uid="uid://rxkaeeyabjbm" path="res://00 Core/B Control/MyLabelShow/my_label_show.tscn" id="10_jj44l"]
+[ext_resource type="PackedScene" uid="uid://bbulx8o140wuv" path="res://00 Core/B Control/MyOptions/my_options.tscn" id="11_6yssy"]
+[ext_resource type="PackedScene" uid="uid://d0hsjj6slid10" path="res://00 Core/B Control/MyPalette/my_palette.tscn" id="12_nsxym"]
+[ext_resource type="PackedScene" uid="uid://w4iicwgoar3v" path="res://00 Core/B Control/MyPaletteGradient/my_palette_gradient.tscn" id="13_q35pn"]
+[ext_resource type="PackedScene" uid="uid://dtx6756kbb0vq" path="res://00 Core/B Control/MySlider/my_slider.tscn" id="14_tv7qu"]
+[ext_resource type="PackedScene" uid="uid://c4wji2n413bjn" path="res://00 Core/B Control/MySliderMinMax/my_slider_min_max.tscn" id="15_3o75h"]
+[ext_resource type="PackedScene" uid="uid://1lmlvb6sr4o4" path="res://00 Core/B Control/MySliderVector/my_slider_vector.tscn" id="16_qgwn3"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_1u8w0"]
+font = ExtResource("2_jhpd4")
+font_size = 8
+
+[node name="MenuAll" type="Control" unique_id=1478685164]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="MyButtonBg" parent="." unique_id=1022440833 instance=ExtResource("1_sdnps")]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 128.0
+offset_bottom = 32.0
+_image = null
+_label_settings = SubResource("LabelSettings_1u8w0")
+
+[node name="MyCheckBox" parent="." unique_id=510209226 instance=ExtResource("3_2v2ga")]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 48.0
+offset_right = 122.0
+offset_bottom = 64.0
+button_group = ExtResource("4_lieqk")
+
+[node name="MyCheckRadio" parent="." unique_id=1469715982 instance=ExtResource("5_nymos")]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 64.0
+offset_right = 120.0
+offset_bottom = 80.0
+button_pressed = true
+_is_checked = true
+
+[node name="MyCheckRadio2" parent="." unique_id=1064276420 instance=ExtResource("5_nymos")]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 80.0
+offset_right = 120.0
+offset_bottom = 96.0
+
+[node name="MyCheckRadio3" parent="." unique_id=367880684 instance=ExtResource("5_nymos")]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 96.0
+offset_right = 120.0
+offset_bottom = 112.0
+
+[node name="MyCounter" parent="." unique_id=1831817900 instance=ExtResource("6_21lds")]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 128.0
+offset_right = 128.0
+offset_bottom = 144.0
+
+[node name="MyCounterFour" parent="." unique_id=60179964 instance=ExtResource("7_k2cs0")]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 160.0
+offset_right = 128.0
+offset_bottom = 184.0
+
+[node name="MyInput" parent="." unique_id=828815797 instance=ExtResource("8_c08qd")]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 192.0
+offset_right = 128.0
+offset_bottom = 208.0
+
+[node name="MyLabelCopy" parent="." unique_id=101876145 instance=ExtResource("9_vb8of")]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 224.0
+offset_right = 94.0
+offset_bottom = 240.0
+
+[node name="MyLabelShow" parent="." unique_id=1056832875 instance=ExtResource("10_jj44l")]
+layout_mode = 1
+offset_left = 16.0
+offset_top = 240.0
+offset_right = 94.0
+offset_bottom = 256.0
+
+[node name="MyOptions" parent="." unique_id=146623055 instance=ExtResource("11_6yssy")]
+layout_mode = 0
+offset_left = 144.0
+offset_top = 16.0
+offset_right = 256.0
+offset_bottom = 32.0
+_key_shortcuts = true
+
+[node name="MyPalette" parent="." unique_id=641335859 instance=ExtResource("12_nsxym")]
+layout_mode = 0
+offset_left = 144.0
+offset_top = 48.0
+offset_right = 256.0
+offset_bottom = 64.0
+
+[node name="MyPaletteGradient" parent="." unique_id=550087362 instance=ExtResource("13_q35pn")]
+layout_mode = 0
+offset_left = 144.0
+offset_top = 64.0
+offset_right = 256.0
+offset_bottom = 80.0
+
+[node name="MySlider" parent="." unique_id=772621511 instance=ExtResource("14_tv7qu")]
+layout_mode = 0
+offset_left = 144.0
+offset_top = 112.0
+offset_right = 256.0
+offset_bottom = 132.0
+
+[node name="MySliderMinMax" parent="." unique_id=1451573831 instance=ExtResource("15_3o75h")]
+layout_mode = 0
+offset_left = 144.0
+offset_top = 160.0
+offset_right = 256.0
+offset_bottom = 188.0
+
+[node name="MySliderVector" parent="." unique_id=1715463378 instance=ExtResource("16_qgwn3")]
+layout_mode = 0
+offset_left = 144.0
+offset_top = 222.0
+offset_right = 256.0
+offset_bottom = 254.0

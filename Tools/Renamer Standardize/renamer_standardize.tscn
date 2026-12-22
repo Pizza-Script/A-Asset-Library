@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://vg2xkdgjgby"]
+
+[ext_resource type="Script" uid="uid://cpsbul26tjv5u" path="res://Tools/Renamer Standardize/renamer_standardize.gd" id="1_pvqm2"]
+
+[node name="RenamerStandardize" type="Node2D" unique_id=566648956]
+script = ExtResource("1_pvqm2")

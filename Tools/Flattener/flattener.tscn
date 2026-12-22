@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://p1sx4g4a1hc3"]
+
+[ext_resource type="Script" uid="uid://ck4t18i6p5hg3" path="res://Tools/Flattener/flattener.gd" id="1_4mofo"]
+
+[node name="Flattener" type="Node2D" unique_id=566648956]
+script = ExtResource("1_4mofo")
+_cell_size = Vector2i(8, 11)

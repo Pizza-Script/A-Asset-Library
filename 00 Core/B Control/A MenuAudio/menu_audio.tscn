@@ -1,0 +1,26 @@
+[gd_scene load_steps=6 format=3 uid="uid://d25tyl10m6pqq"]
+
+[ext_resource type="Script" uid="uid://saoe8bd71fx" path="res://00 Core/B Control/A MenuAudio/menu_audio.gd" id="1_d8fkw"]
+[ext_resource type="Texture2D" uid="uid://c1e1xf0usfw0u" path="res://00 Core/B Control/A MenuAudio/menu_audio_0.png" id="2_m6ltp"]
+[ext_resource type="Texture2D" uid="uid://lesbo7kbxrry" path="res://00 Core/B Control/A MenuAudio/menu_audio_1.png" id="3_cpf3q"]
+[ext_resource type="Texture2D" uid="uid://c4ixi13mejhy8" path="res://00 Core/B Control/A MenuAudio/menu_audio_2.png" id="4_ijxvy"]
+[ext_resource type="Script" uid="uid://j4mokvq7k3q3" path="res://00 Core/B Control/MyButton/my_button.gd" id="5_cpf3q"]
+
+[node name="MenuAudio" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 128.0
+offset_bottom = 32.0
+mouse_filter = 1
+script = ExtResource("1_d8fkw")
+_audio_0 = ExtResource("2_m6ltp")
+_audio_1 = ExtResource("3_cpf3q")
+_audio_2 = ExtResource("4_ijxvy")
+
+[node name="BtnAudio" type="TextureButton" parent="."]
+layout_mode = 0
+offset_right = 16.0
+offset_bottom = 16.0
+mouse_filter = 1
+texture_normal = ExtResource("4_ijxvy")
+script = ExtResource("5_cpf3q")

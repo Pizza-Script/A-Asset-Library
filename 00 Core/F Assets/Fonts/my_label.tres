@@ -1,0 +1,6 @@
+[gd_resource type="LabelSettings" format=3 uid="uid://bpwrgbrynbirg"]
+
+[ext_resource type="FontFile" uid="uid://deea0daot1elp" path="res://00 Core/F Assets/Fonts/M6x11.ttf" id="1_hh2np"]
+
+[resource]
+font = ExtResource("1_hh2np")

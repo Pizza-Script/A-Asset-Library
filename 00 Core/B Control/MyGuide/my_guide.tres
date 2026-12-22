@@ -1,0 +1,7 @@
+[gd_resource type="LabelSettings" load_steps=2 format=3 uid="uid://cs5ienm1a5ul2"]
+
+[ext_resource type="FontFile" uid="uid://duxainnndtyei" path="res://00 Core/F Assets/Fonts/5x5 mono.ttf" id="1_eqp4n"]
+
+[resource]
+font = ExtResource("1_eqp4n")
+font_size = 8

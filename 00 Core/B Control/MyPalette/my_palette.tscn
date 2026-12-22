@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://d0hsjj6slid10"]
+
+[ext_resource type="Script" uid="uid://bb00bknwb56hs" path="res://00 Core/B Control/MyPalette/my_palette.gd" id="1_w34fn"]
+[ext_resource type="LabelSettings" uid="uid://bpwrgbrynbirg" path="res://00 Core/F Assets/Fonts/my_label.tres" id="2_kbq6p"]
+[ext_resource type="Texture2D" uid="uid://cygk8tx51kifi" path="res://00 Core/B Control/MyPalette/Texture/left.png" id="3_h4yng"]
+[ext_resource type="Script" uid="uid://j4mokvq7k3q3" path="res://00 Core/B Control/MyButton/my_button.gd" id="4_3no8f"]
+[ext_resource type="Texture2D" uid="uid://c4c0pcjgjk0ee" path="res://00 Core/B Control/MyPalette/Texture/right.png" id="7_s6ece"]
+
+[node name="MyPalette" type="Control" unique_id=641335859]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 120.0
+offset_bottom = 8.0
+script = ExtResource("1_w34fn")
+_label_settings = ExtResource("2_kbq6p")
+
+[node name="Label" type="Label" parent="." unique_id=495635356]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = -1.0
+offset_top = -4.0
+offset_right = 41.0
+offset_bottom = 4.0
+grow_vertical = 2
+text = "PALETTE"
+label_settings = ExtResource("2_kbq6p")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=440748664]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -17.0
+offset_top = -4.0
+offset_right = -9.0
+offset_bottom = 4.0
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="BtnLeft" type="TextureButton" parent="." unique_id=1945363887]
+process_mode = 3
+layout_mode = 0
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -31.0
+offset_top = -8.0
+offset_right = -15.0
+offset_bottom = 8.0
+focus_mode = 0
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("3_h4yng")
+script = ExtResource("4_3no8f")
+
+[node name="BtnRight" type="TextureButton" parent="." unique_id=841592638]
+process_mode = 3
+layout_mode = 0
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -11.0
+offset_top = -8.0
+offset_right = 5.0
+offset_bottom = 8.0
+focus_mode = 0
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("7_s6ece")
+script = ExtResource("4_3no8f")

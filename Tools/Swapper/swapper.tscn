@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://bhcnsikhjvxm5"]
+
+[ext_resource type="Script" uid="uid://bhw1fjvpqvs4j" path="res://Tools/Swapper/swapper.gd" id="1_ync68"]
+
+[node name="Swapper" type="Node2D" unique_id=1137087860]
+script = ExtResource("1_ync68")
+_frames = Array[int]([1, 0, 3, 2])

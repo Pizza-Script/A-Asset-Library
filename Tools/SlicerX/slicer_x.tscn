@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://ca8sxg3akktdk"]
+
+[ext_resource type="Script" uid="uid://df4vov8cec3tg" path="res://Tools/SlicerX/slicer_x.gd" id="1_jkxuo"]
+
+[node name="SlicerX" type="Node2D" unique_id=80055278]
+script = ExtResource("1_jkxuo")
+_x_size = 360

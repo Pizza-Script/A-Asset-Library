@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://b5joj4kkvbum"]
+
+[ext_resource type="Script" uid="uid://h442too5qn4p" path="res://Tools/Resizer/resizer.gd" id="1_iykuf"]
+
+[node name="Resizer" type="Node2D" unique_id=566648956]
+script = ExtResource("1_iykuf")
+_target_size = Vector2i(48, 48)

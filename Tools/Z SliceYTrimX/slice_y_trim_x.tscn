@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cnj3qojgqo537"]
+
+[ext_resource type="Script" uid="uid://baiqp4ofhsg2u" path="res://Tools/Z SliceYTrimX/slice_y_trim_x.gd" id="1_3bv17"]
+
+[node name="SliceYTrimX" type="Node2D" unique_id=566648956]
+script = ExtResource("1_3bv17")
+_x_size = 44
+_y_size = 28

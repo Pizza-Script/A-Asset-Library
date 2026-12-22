@@ -1,0 +1,36 @@
+[remap]
+
+importer="font_data_dynamic"
+type="FontFile"
+uid="uid://dbsa238ntn852"
+path="res://.godot/imported/12 mono.ttf-a0f29877a27dfc3d627516f5e505bdae.fontdata"
+
+[deps]
+
+source_file="res://00 Core/F Assets/Fonts/12 mono.ttf"
+dest_files=["res://.godot/imported/12 mono.ttf-a0f29877a27dfc3d627516f5e505bdae.fontdata"]
+
+[params]
+
+Rendering=null
+antialiasing=1
+generate_mipmaps=false
+disable_embedded_bitmaps=true
+multichannel_signed_distance_field=false
+msdf_pixel_range=8
+msdf_size=48
+allow_system_fallback=true
+force_autohinter=false
+modulate_color_glyphs=false
+hinting=1
+subpixel_positioning=4
+keep_rounding_remainders=true
+oversampling=0.0
+Fallbacks=null
+fallbacks=[]
+Compress=null
+compress=true
+preload=[]
+language_support={}
+script_support={}
+opentype_features={}

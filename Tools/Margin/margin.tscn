@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://deia4twejh5tp"]
+
+[ext_resource type="Script" uid="uid://cq4fcr6qw4vru" path="res://Tools/Margin/margin.gd" id="1_34x46"]
+
+[node name="Margin" type="Node2D" unique_id=2087404257]
+script = ExtResource("1_34x46")
+_cell_size = Vector2i(8, 8)
+_margin = 4

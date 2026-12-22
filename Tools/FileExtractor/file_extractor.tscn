@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bsbhnn1eqla7e"]
+
+[ext_resource type="Script" uid="uid://c2vyaygntab3w" path="res://Tools/FileExtractor/file_extractor.gd" id="1_77o0w"]
+
+[node name="FileExtractor" type="Node2D" unique_id=1115134632]
+script = ExtResource("1_77o0w")
